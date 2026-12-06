@@ -13,6 +13,11 @@ Read the text the user gives (pasted, a file, or a document they named). Check t
 - Lists of exactly three, again and again.
 - Inflated or promotional words. Examples, not a full list: leverage, delve, seamless, robust, showcase, spearheaded, cutting-edge, passionate, journey, utilize, harness, foster, elevate, streamline, unlock, empower, pivotal, crucial, landscape, realm, tapestry, testament, navigate, ever-evolving, game-changer, synergy, holistic, meticulous, innovative. Flag any other word of the same kind.
 - Moreover / Furthermore / Additionally as openers.
+- "Not only X but also Y".
+- Empty openers and closers: "In today's fast-paced world", "In summary", "Overall", "I hope this helps".
+- A question that sets up its own answer: "The result? …", "Why does this matter? Because …".
+- Every bullet starting with a bold label and a colon.
+- A claim credited to unnamed people: "experts say", "many believe", "studies show", with no source.
 - Every sentence the same length and rhythm.
 - Headings with a colon and a subtitle.
 - A sentence that claims more than the product or the work does.

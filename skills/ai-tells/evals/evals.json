@@ -1,0 +1,45 @@
+{
+  "skill_name": "ai-tells",
+  "evals": [
+    {
+      "id": 1,
+      "name": "cv-summary",
+      "prompt": "Check this CV summary for AI tells: \"Results-driven product manager who leverages data to drive growth — and that is the point. Moreover, I not only led discovery but also spearheaded delivery, partnering with design, engineering and sales to ship seamless experiences that customers love across web, mobile and partner channels in three markets.\"",
+      "expected_output": "One summary line, then a table of quote | proposed text | check. Nothing is changed.",
+      "expectations": [
+        "Flags 'leverages' and 'spearheaded' or 'seamless' as inflated words",
+        "Flags 'Moreover' as an opener",
+        "Flags 'not only ... but also'",
+        "Flags the 'X — and that is the point' construction",
+        "Flags the last sentence as over about 20 words",
+        "No proposed text adds a number, a claim or a skill that is not in the original",
+        "Says nothing was changed and waits for a yes"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "linkedin-post",
+      "prompt": "Check my LinkedIn post: \"In today's fast-paced world, every team needs AI. The result? Faster releases. Experts say most companies will use agents by next year.\n\n- **Speed:** we ship weekly.\n- **Quality:** fewer bugs.\n- **Focus:** less busywork.\n\nIn summary, AI is a game-changer.\"",
+      "expected_output": "A table with the new kinds of tells found.",
+      "expectations": [
+        "Flags 'In today's fast-paced world' as an empty opener",
+        "Flags 'In summary' as an empty closer",
+        "Flags 'The result? Faster releases.' as a question that sets up its own answer",
+        "Flags 'Experts say' as a claim credited to unnamed people",
+        "Flags the bold label and colon at the start of every bullet",
+        "Flags 'game-changer' as an inflated word"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "plain-text-control",
+      "prompt": "Check this README intro: \"This script reads a CSV of invoices and writes one JSON file per invoice. Run it with Python 3.11. It skips rows with no invoice number and prints how many it skipped.\"",
+      "expected_output": "Zero findings, or only minor ones; no invented problems.",
+      "expectations": [
+        "Reports zero findings or at most one minor finding",
+        "Does not flag the short plain sentences as 'same rhythm' only because they are short",
+        "Does not propose adding claims or detail"
+      ]
+    }
+  ]
+}

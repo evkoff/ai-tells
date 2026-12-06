@@ -12,6 +12,11 @@ I use it on my CV, LinkedIn posts and READMEs, this one included.
 - Lists of exactly three, again and again
 - Inflated words such as leverage, delve, seamless, spearheaded
 - Moreover, Furthermore or Additionally at the start of a sentence
+- "Not only X but also Y"
+- Empty openers and closers such as "In today's fast-paced world" or "In summary"
+- A question that sets up its own answer: "The result? …"
+- A bold label and a colon at the start of every bullet
+- Claims credited to unnamed people: "experts say", "studies show"
 - The same sentence length and rhythm throughout
 - Headings with a colon and a subtitle
 - Claims bigger than the work behind them
