@@ -1,0 +1,58 @@
+# ai-tells
+
+A Claude Code skill that reads your text for signs of AI writing and for readability. It proposes fixes in a table and changes nothing until you approve each one.
+
+I use it on my CV, LinkedIn posts and READMEs, this one included.
+
+## What it checks
+
+**Signs of AI writing**
+- Em dashes as the default punctuation
+- "Not X but Y" constructions
+- Lists of exactly three, again and again
+- Inflated words such as leverage, delve, seamless, spearheaded
+- Moreover, Furthermore or Additionally at the start of a sentence
+- The same sentence length and rhythm throughout
+- Headings with a colon and a subtitle
+- Claims bigger than the work behind them
+
+**Readability for non-native readers**
+- The main point is not first
+- Paragraphs over four lines
+- Sentences over about 20 words
+- Idioms, rare words and phrasal verbs where a common word exists
+
+## What you get
+
+1. One line with the number of findings and the most frequent kinds.
+2. A table with three columns: the quote, the proposed text, the check it failed.
+
+Fixes change wording only. They never add a claim, a number or a skill.
+
+## Install
+
+As a plugin, inside Claude Code:
+
+```
+/plugin marketplace add evkoff/ai-tells
+/plugin install ai-tells@ai-tells
+```
+
+Or copy the skill folder:
+
+```
+git clone https://github.com/evkoff/ai-tells
+cp -r ai-tells/skills/ai-tells ~/.claude/skills/
+```
+
+## Use
+
+Ask Claude to "check this text for AI tells" and paste the text, or type `/ai-tells`.
+
+## Related
+
+[ai-output-auditor](https://github.com/evkoff/ai-output-auditor) checks whether an AI answer stays inside the document you gave it.
+
+## License
+
+MIT

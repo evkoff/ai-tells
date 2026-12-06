@@ -1,0 +1,7 @@
+{
+  "name": "ai-tells",
+  "description": "Finds signs of AI writing and readability problems in a text and proposes plain fixes.",
+  "version": "1.0.0",
+  "author": { "name": "Eugenia Kolesnikova", "url": "https://github.com/evkoff" },
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ai-tells",
+  "owner": { "name": "Eugenia Kolesnikova", "url": "https://github.com/evkoff" },
+  "plugins": [
+    {
+      "name": "ai-tells",
+      "source": "./",
+      "description": "Finds signs of AI writing and readability problems in a text and proposes plain fixes."
+    }
+  ]
+}
