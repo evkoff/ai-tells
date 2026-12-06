@@ -1,6 +1,6 @@
 {
   "name": "ai-tells",
-  "owner": { "name": "Eugenia Kolesnikova", "url": "https://github.com/evkoff" },
+  "owner": { "name": "Evgeniya Kolesnikov", "url": "https://github.com/evkoff" },
   "plugins": [
     {
       "name": "ai-tells",

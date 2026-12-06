@@ -45,6 +45,13 @@ git clone https://github.com/evkoff/ai-tells
 cp -r ai-tells/skills/ai-tells ~/.claude/skills/
 ```
 
+Other agents that read the Agent Skills format (tested in Antigravity CLI; Codex reads the same folder). From your project folder:
+
+```
+mkdir -p .agents/skills
+cp -r ai-tells/skills/ai-tells .agents/skills/
+```
+
 ## Use
 
 Ask Claude to "check this text for AI tells" and paste the text, or type `/ai-tells`.
