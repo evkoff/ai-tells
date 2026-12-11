@@ -8,19 +8,26 @@ description: Reads a text for signs that it was written by an AI and for readabi
 Read the text the user gives (pasted, a file, or a document they named). Check two things.
 
 ## AI-written tells
-- Em dashes used as the default punctuation.
-- "Not X but Y" and "X — and that is the point" constructions.
+- Em dashes: none in short copy (CV, site, post); one or two in a long text, only where a comma or period reads worse.
+- "Not X but Y", "X — and that is the point", and the negative list "No slides. No meetings. Just code."
 - Lists of exactly three, again and again.
-- Inflated or promotional words. Examples, not a full list: leverage, delve, seamless, robust, showcase, spearheaded, cutting-edge, passionate, journey, utilize, harness, foster, elevate, streamline, unlock, empower, pivotal, crucial, landscape, realm, tapestry, testament, navigate, ever-evolving, game-changer, synergy, holistic, meticulous, innovative. Flag any other word of the same kind.
+- Inflated or promotional words. Examples, not a full list: leverage, delve, seamless, robust, showcase, spearheaded, cutting-edge, passionate, journey, utilize, harness, foster, elevate, streamline, unlock, empower, pivotal, crucial, landscape, realm, tapestry, testament, navigate, ever-evolving, game-changer, synergy, holistic, meticulous, innovative. Flag any other word of the same kind, and phrases that inflate importance: "plays a key role in", "a turning point for the team".
+- "Serves as", "acts as", "stands as" where "is" says the same.
 - Moreover / Furthermore / Additionally as openers.
 - "Not only X but also Y".
-- Empty openers and closers: "In today's fast-paced world", "In summary", "Overall", "I hope this helps".
+- Empty openers and closers: "In today's fast-paced world", "To be frank", "Here is what matters", "In summary", "Overall", "I hope this helps", and a last line that is a slogan or aphorism ("Data tells a story — if you listen.").
+- A setup that sells a plain point as a secret: "What most teams miss…", "The part nobody talks about…".
+- A colon that stages a reveal in running text: "The trick: one shared backlog." Colons before a list, a label or a quote are fine.
+- A trailing -ing clause that claims a meaning: "…, highlighting our focus on quality", "…, reflecting the team's growth".
+- A line that tells the reader what to notice instead of showing it: "The takeaway is…", "This matters because…" with no fact after it, "Needless to say".
 - A question that sets up its own answer: "The result? …", "Why does this matter? Because …".
-- Every bullet starting with a bold label and a colon.
+- Short dramatic fragments: "That's it.", "Simple.", "And it worked."
+- Every bullet starting with a bold label and a colon; bold words scattered inside sentences; emoji in headings.
+- One thing named by several words in turn (the tool, the assistant, the platform) when one word would do.
 - A claim credited to unnamed people: "experts say", "many believe", "studies show", with no source.
 - Every sentence the same length and rhythm.
 - Headings with a colon and a subtitle.
-- A sentence that claims more than the product or the work does.
+- A sentence that claims more than the product or the work does, or that could move unchanged to another person or company because it says nothing specific about this one.
 
 ## Readability — skimmable, plain for a non-native reader
 - The main point is not first in the text or in its paragraph.

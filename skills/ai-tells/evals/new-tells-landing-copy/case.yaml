@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: new-tells-landing-copy
+expected_outcome: |
+  A summary line and a table of quote | proposed text | check. It flags the new kinds of tells
+  (secret-selling setup, colon reveal, "serves as", trailing -ing meaning clause, synonym cycling,
+  "the takeaway is", negative list, "That's it." fragment, slogan last line). Nothing is changed.

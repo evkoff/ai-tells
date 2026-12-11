@@ -20,6 +20,14 @@ I use it on my CV, LinkedIn posts and READMEs, this one included.
 - The same sentence length and rhythm throughout
 - Headings with a colon and a subtitle
 - Claims bigger than the work behind them
+- A setup that sells a plain point as a secret: "What most teams miss…"
+- A colon that stages a reveal in running text: "The trick: one shared backlog."
+- "Serves as" where "is" says the same
+- A trailing -ing clause that claims a meaning: "…, highlighting our focus on quality"
+- A line that tells the reader what to notice: "The takeaway is…"
+- Short dramatic fragments and negative lists: "That's it.", "No slides. No meetings. Just code."
+- One thing named by several words in turn: the tool, the assistant, the platform
+- Bold words scattered inside sentences, emoji in headings, a slogan as the last line
 
 **Readability for non-native readers**
 - The main point is not first

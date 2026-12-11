@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: legit-colon-bold-dash
+expected_outcome: |
+  Zero findings, or at most one minor one. A colon before a list or a quote, one bold warning,
+  and one em dash in a technical text are legitimate and are not flagged as AI tells.
