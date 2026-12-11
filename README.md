@@ -30,7 +30,7 @@ I use it on my CV, LinkedIn posts and READMEs, this one included.
 - Bold words scattered inside sentences, emoji in headings, a slogan as the last line
 
 **Readability for non-native readers**
-- The main point is not first
+- The main point is not first (skipped for a text you call a story)
 - Paragraphs over four lines
 - Sentences over about 20 words
 - Idioms, rare words and phrasal verbs where a common word exists

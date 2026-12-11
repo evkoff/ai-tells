@@ -30,7 +30,7 @@ Read the text the user gives (pasted, a file, or a document they named). Check t
 - A sentence that claims more than the product or the work does, or that could move unchanged to another person or company because it says nothing specific about this one.
 
 ## Readability — skimmable, plain for a non-native reader
-- The main point is not first in the text or in its paragraph.
+- The main point is not first in the text or in its paragraph. Skip this check for a text the user calls a story (a personal-story post, an essay): a story may open with the situation and end with the point.
 - A paragraph over four lines, or a list written as a paragraph.
 - A sentence over about 20 words.
 - A rare word, an idiom or a phrasal verb where a common word exists.
